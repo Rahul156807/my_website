@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fictional Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <!-- Mobile Menu Icon -->
+            <div class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= HOME SECTION ================= -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Alex Creed</span></h1>
+            <p>A Fictional Web Developer building visually stunning digital experiences.</p>
+            <a class="btn" href="#projects">Explore Projects</a>
+        </div>
+
+        <div class="home-img">
+            <div class="circle"></div>
+            <img src="good.jpg" alt="Profile">
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="about-section">
+    <div class="about-container">
+
+        <div class="about-img">
+            <img src="https://via.placeholder.com/350x350" alt="About Image">
+        </div>
+
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                Hi, I’m <strong>Rahul Sharma</strong>, I am a Full-Stack Developer with a strong passion for Machine Learning and Data Science. Skilled in MERN Stack (MongoDB, Express.js, React.js, Node.js), SQL, Python, and DSA in Java, I enjoy building scalable web applications and intelligent ML models.
+
+Currently, I am learning and exploring Artificial Intelligence, Machine Learning & Data Science, working on projects that combine software development and AI-powered solutions. My goal is to bridge the gap between web technologies and data-driven intelligence to create impactful products.
+
+            <p>
+                I specialize in crafting responsive interfaces using HTML, CSS, and JavaScript. 
+                I enjoy experimenting with creative UI designs, animations, and performance 
+                optimization to deliver seamless user experiences.
+            </p>
+
+            <p>
+                When I’m not coding, you’ll find me exploring futuristic UI concepts, 
+                playing with design tools, or learning new skills that help me grow 
+                as a developer.
+            </p>
+
+            <a href="#projects" class="about-btn">View My Work</a>
+        </div>
+
+    </div>
+</section>
+<!-- ================= PROJECTS SECTION ================= -->
+<section id="projects" class="projects-section">
+    <h2 class="section-title">My Projects</h2>
+
+    <section class="projects-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project Image">
+            <div class="project-info">
+                <h3>Galaxy Portfolio</h3>
+                <p>
+                    A futuristic portfolio website concept featuring neon graphics, 
+                    smooth animations, and responsive UI using HTML, CSS & JavaScript.
+                </p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project Image">
+            <div class="project-info">
+                <h3>Urban Food Hub</h3>
+                <p>
+                    A fictional food ordering UI design with modern layouts, 
+                    dynamic menu cards, and cartoon-style product illustrations.
+                </p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+         <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project Image">
+            <div class="project-info">
+                <h3>Urban Food Hub</h3>
+                <p>
+                    A fictional food ordering UI design with modern layouts, 
+                    dynamic menu cards, and cartoon-style product illustrations.
+                </p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+        </div>
+    </section
+<!-- ================= CONTACT US SECTION ================= -->
+<section id="contact" class="contact-section">
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-container">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>
+                Feel free to reach out for collaborations, project discussions, or 
+                any fictional business inquiries. I’d love to hear from you!
+            </p>
+
+            <p><strong>Email:</strong> contact@fictionaldev.com</p>
+            <p><strong>Phone:</strong> +1 555-123-9876</p>
+            <p><strong>Location:</strong> Neo City, Digital Universe</p>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+        
+    </div>
+    
+    <!-- Contact Info Below Form -->
+<div class="contact-info">
+    <h3>Other Ways to Reach Me</h3>
+    <ul>
+        <li><strong>Email:</strong> rahulportfolio@example.com</li>
+        <li><strong>WhatsApp:</strong> +91 98765 43210</li>
+        <li><strong>LinkedIn:</strong> 
+            <a href="https://linkedin.com/in/rahul-developer" target="_blank">
+                linkedin.com/in/rahul-developer
+            </a>
+        </li>
+    </ul>
+</div>
+
+</section>
+
+    <script src="script.js"></script>
+    <script>
+    function revealElements() {
+        let reveals = document.querySelectorAll('.reveal');
+
+        reveals.forEach((el) => {
+            let windowHeight = window.innerHeight;
+            let top = el.getBoundingClientRect().top;
+
+            if (top < windowHeight - 100) {
+                el.classList.add("active");
+            }
+        });
+    }
+    
+
+    window.addEventListener("scroll", revealElements);
+</script>
+
+</body>
+</html>
